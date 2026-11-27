@@ -143,6 +143,12 @@ python scripts/value_compare.py \
 - [全球菜系](references/global-cuisines.md) · [基础菜品模板](references/meal-catalog.md)
 - [社区攻略证据与横向比较](references/social-intel.md)
 
+## 常见问题 · FAQ
+
+- **留子厨房和普通菜谱生成提示词有什么区别？** 普通提示词只给静态菜谱；留子厨房先盘点冰箱剩菜、厨具（只有一口电饭煲或平底锅也能做）、预算与过敏原，再用 3 个零依赖 Python 标准库脚本算清买菜克数、核查食品安全，并支持炒咸了、水多了的半途救场。
+- **Does it require API keys or third-party Python packages?** No. All three helper scripts (`grocery_planner.py`, `meal_check.py`, `value_compare.py`) use the Python 3 standard library only, and install cleanly via `gh skill install yuzhang-zhong/liuzi-kitchen liuzi-kitchen` or `npx skills add`.
+- **What kitchen setups and cuisines does it fit?** Built for dorms, studio apartments, and solo international-student ("留子") kitchens across 9 global home-cooking traditions, with explicit thermometer/storage safety gates rather than medical dietary claims.
+
 ## English
 
 Liuzi Kitchen turns pantry contents, equipment, budget, dietary restrictions, and time into practical next steps. Its six modes cover recommendations, meal planning, shopping quantities, source comparison, live cooking rescue, and safe leftover reuse.
