@@ -7,6 +7,7 @@ authors:
     given-names: "Yuzhang"
 repository-code: "https://github.com/yuzhang-zhong/liuzi-kitchen"
 url: "https://github.com/yuzhang-zhong/liuzi-kitchen"
+license: "MIT"
 abstract: "Installable bilingual Chinese/English Agent Skill and zero-dependency Python standard-library toolkit for international students cooking on a budget: leftover fridge/pantry meal planning with a rice cooker or single pan, gram-level grocery sizing, allergen & food-safety gates, and live cooking rescue."
 keywords:
   - "agent-skill"

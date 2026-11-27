@@ -1,6 +1,7 @@
 ---
 name: liuzi-kitchen
 description: "Dynamic bilingual Chinese/English international-student kitchen assistant (留子厨房) for college students living abroad to cook safe, tasty, budget-friendly meals from whatever is left in the fridge/pantry using just a rice cooker or one pan, calculate grocery shopping amounts, check food allergies/allergens, and save a dish mid-cook if you added too much salt or water. 适用场景：出国读书留学生做饭、一口电饭煲或平底锅清冰箱剩菜凑菜谱、一周省钱备餐、算超市买菜克数、查食物过敏与食品安全、菜炒咸了或翻车实时补救救场。"
+license: MIT
 ---
 
 # Liuzi Kitchen / 留子厨房

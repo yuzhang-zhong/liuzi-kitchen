@@ -21,5 +21,6 @@
   ],
   "skills": [
     "./skills/liuzi-kitchen"
-  ]
+  ],
+  "license": "MIT"
 }

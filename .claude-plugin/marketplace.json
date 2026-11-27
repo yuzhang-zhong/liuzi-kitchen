@@ -24,7 +24,8 @@
         "food-allergies",
         "food-safety",
         "budget-cooking"
-      ]
+      ],
+      "license": "MIT"
     }
   ]
 }

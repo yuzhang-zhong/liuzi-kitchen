@@ -24,6 +24,9 @@
     "budget-cooking"
   ],
   "pi": {
-    "skills": ["./skills/liuzi-kitchen"]
-  }
+    "skills": [
+      "./skills/liuzi-kitchen"
+    ]
+  },
+  "license": "MIT"
 }
