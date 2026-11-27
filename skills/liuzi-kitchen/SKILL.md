@@ -1,6 +1,6 @@
 ---
 name: liuzi-kitchen
-description: "Dynamic bilingual Chinese/English international-student kitchen assistant (留子厨房) for safe, tasty, health-conscious, budget-friendly global student cooking. Use when an AI agent (Codex, Claude Code, GitHub Copilot, Cursor) should adapt to pantry/fridge inventory and dorm equipment (rice cooker, single pan), build meal-prep plans, calculate grocery shopping quantities, run food-safety and allergen checks, compare grocery value, rescue oversalted/watery/undercooked dishes in progress, or transform leftovers. 适用场景：留学生做饭、清冰箱剩菜改造、一周省钱备餐食谱、超市买菜算量、饮食过敏与食品安全检查、做饭翻车实时救场。"
+description: "Dynamic bilingual Chinese/English international-student kitchen assistant (留子厨房) for college students living abroad to cook safe, tasty, budget-friendly meals from whatever is left in the fridge/pantry using just a rice cooker or one pan, calculate grocery shopping amounts, check food allergies/allergens, and save a dish mid-cook if you added too much salt or water. 适用场景：出国读书留学生做饭、一口电饭煲或平底锅清冰箱剩菜凑菜谱、一周省钱备餐、算超市买菜克数、查食物过敏与食品安全、菜炒咸了或翻车实时补救救场。"
 ---
 
 # Liuzi Kitchen / 留子厨房

@@ -1,0 +1,29 @@
+{
+  "name": "liuzi-kitchen",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bilingual international-student kitchen Agent Skill and Python helpers for budget fridge/pantry cooking with a rice cooker or single pan, grocery sizing, food-allergy checks, and oversalted-dish cooking rescue.",
+  "repository": "github:yuzhang-zhong/liuzi-kitchen",
+  "keywords": [
+    "agent-skill",
+    "agent-skills",
+    "claude-skill",
+    "codex-skill",
+    "copilot-skill",
+    "cooking",
+    "student-meals",
+    "international-students",
+    "leftovers",
+    "fridge-recipes",
+    "pantry",
+    "rice-cooker",
+    "meal-prep",
+    "grocery-calculator",
+    "food-allergies",
+    "food-safety",
+    "budget-cooking"
+  ],
+  "pi": {
+    "skills": ["./skills/liuzi-kitchen"]
+  }
+}

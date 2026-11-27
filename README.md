@@ -11,12 +11,14 @@
 帮留学生清冰箱剩菜做饭、控预算一周备餐、算超市买菜分量、检查饮食过敏原与食品安全、还能做饭翻车救场的双语 AI 厨房 Skill。<br>
 A bilingual Agent Skill and Python helper for international students cooking on a budget: leftover fridge/pantry meal plans with a rice cooker or single pan, grocery quantities, allergen & food-safety checks, and live cooking rescue.
 
-[![Codex Skill](https://img.shields.io/badge/Agent-Codex_Skill-2563eb)](SKILL.md)
+[![Codex Skill](https://img.shields.io/badge/Agent-Codex_Skill-2563eb)](skills/liuzi-kitchen/SKILL.md)
 [![Python](https://img.shields.io/badge/3_个工具-Python_标准库-3776AB)](#三个可以独立运行的小工具)
 
 [开始使用](#三步开始) · [实际输出](#一分钟看懂采购量助手) · [六种模式](#六种模式一套厨房) · [独立工具](#三个可以独立运行的小工具) · [安全边界](#安全价格和信息边界) · [English](#english)
 
 </div>
+
+> **一句话速览 / Quick answer：** `liuzi-kitchen`（留子厨房）是专为出国读书留学生与独居做饭设计的双语 AI 厨房技能（Agent Skill）与 Python 工具：只有一口电饭煲或平底锅，也能按冰箱剩菜凑出便宜健康的菜谱、算清超市买菜克数、核查食物过敏原与食品安全，遇到菜炒太咸、水多或半生不熟还能实时指导补救。 / An installable Agent Skill for college students living abroad to cook cheap, safe meals from whatever is left in the fridge using a rice cooker or one pan, calculate shopping amounts, check food allergies, and save a dish if you added too much salt.
 
 一口锅、一个电饭煲、共用冰箱，和不想再浪费的半颗白菜。留子厨房由 **Codex Skill 和三个 Python 小工具**组成，从人数、库存、过敏限制、时间与预算出发，帮你安排采购和做饭，也能在情况变化时接着调整。
 
@@ -51,7 +53,7 @@ python scripts/grocery_planner.py \
 git clone https://github.com/yuzhang-zhong/liuzi-kitchen.git ~/.codex/skills/liuzi-kitchen
 ```
 
-若该目录已存在，请在原安装中更新，不要重复克隆。安装后重新加载 Codex 的 Skills。也可使用兼容的 Skills 安装器，从本仓库根目录安装 [`SKILL.md`](SKILL.md)。
+若该目录已存在，请在原安装中更新，不要重复克隆。安装后重新加载 Codex 的 Skills。也可使用兼容的 Skills 安装器，从本仓库根目录安装 [`SKILL.md`](skills/liuzi-kitchen/SKILL.md)。
 
 仅试用三个辅助脚本时，普通克隆即可：
 
@@ -135,7 +137,7 @@ python scripts/value_compare.py \
 
 ## 按需要阅读
 
-- [Skill 核心流程](SKILL.md)
+- [Skill 核心流程](skills/liuzi-kitchen/SKILL.md)
 - [食品安全与官方来源](references/food-safety.md) · [健康与过敏检查](references/health-checks.md)
 - [动态救场、库存和剩菜](references/dynamic-cooking.md) · [调味与预算](references/flavor-budget.md)
 - [全球菜系](references/global-cuisines.md) · [基础菜品模板](references/meal-catalog.md)

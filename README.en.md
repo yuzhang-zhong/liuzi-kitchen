@@ -11,7 +11,7 @@ A bilingual Codex skill for planning and cooking student meals.
 
 **English** · [简体中文](README.md)
 
-[![Codex Skill](https://img.shields.io/badge/Agent-Codex_Skill-2563eb)](SKILL.md)
+[![Codex Skill](https://img.shields.io/badge/Agent-Codex_Skill-2563eb)](skills/liuzi-kitchen/SKILL.md)
 [![Python tools](https://img.shields.io/badge/3_个工具-Python_标准库-3776AB)](#三个可以独立运行的小工具)
 
 [Start here](#三步开始) · [Sample output](#一分钟看懂采购量助手) · [Six modes](#六种模式一套厨房) · [Standalone tools](#三个可以独立运行的小工具) · [Safety boundaries](#安全价格和信息边界)
@@ -54,7 +54,7 @@ Clone into your local Skills directory:
 git clone https://github.com/yuzhang-zhong/liuzi-kitchen.git ~/.codex/skills/liuzi-kitchen
 ```
 
-If that directory exists, update the existing installation instead of cloning over it. Reload Codex Skills afterward. A compatible Skills installer can also install [`SKILL.md`](SKILL.md) from the repository root.
+If that directory exists, update the existing installation instead of cloning over it. Reload Codex Skills afterward. A compatible Skills installer can also install [`SKILL.md`](skills/liuzi-kitchen/SKILL.md) from the repository root.
 
 To try only the three helper scripts, use a regular clone:
 
@@ -149,7 +149,7 @@ Use each script's `--help` for complete options.
 <a id="按需要阅读"></a>
 ## Further reading
 
-- [Core Skill workflow](SKILL.md)
+- [Core Skill workflow](skills/liuzi-kitchen/SKILL.md)
 - [Food safety and official sources](references/food-safety.md) · [Health and allergy checks](references/health-checks.md)
 - [Live adjustments, inventory, and leftovers](references/dynamic-cooking.md) · [Flavor and budget](references/flavor-budget.md)
 - [Global cuisines](references/global-cuisines.md) · [Basic meal templates](references/meal-catalog.md)

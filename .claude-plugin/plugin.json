@@ -1,8 +1,26 @@
 {
   "name": "liuzi-kitchen",
   "version": "1.0.0",
-  "description": "Dynamic bilingual kitchen skill for safe, healthy, budget-friendly global student cooking, pantry meal prep, grocery sizing, and live cooking rescue.",
-  "author": "yuzhang-zhong",
-  "license": "MIT",
-  "skills": ["../SKILL.md"]
+  "description": "Bilingual international-student kitchen Agent Skill for budget fridge/pantry cooking with a rice cooker or single pan, grocery sizing, food-allergy checks, and oversalted-dish cooking rescue.",
+  "author": {
+    "name": "yuzhang-zhong",
+    "url": "https://github.com/yuzhang-zhong"
+  },
+  "homepage": "https://github.com/yuzhang-zhong/liuzi-kitchen",
+  "repository": "https://github.com/yuzhang-zhong/liuzi-kitchen",
+  "keywords": [
+    "agent-skill",
+    "cooking",
+    "student-meals",
+    "leftovers",
+    "fridge-recipes",
+    "rice-cooker",
+    "grocery-calculator",
+    "food-allergies",
+    "food-safety",
+    "budget-cooking"
+  ],
+  "skills": [
+    "./skills/liuzi-kitchen"
+  ]
 }
