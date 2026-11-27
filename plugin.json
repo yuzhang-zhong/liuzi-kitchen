@@ -11,14 +11,22 @@
   "repository": "https://github.com/yuzhang-zhong/liuzi-kitchen",
   "license": "MIT",
   "keywords": [
-    "cooking",
-    "student-meals",
-    "international-students",
-    "leftovers",
-    "fridge-recipes",
+    "agent-skills",
+    "agent-skill",
+    "claude-skill",
+    "copilot-skill",
+    "codex-skill",
+    "cursor-skill",
+    "meal-prep",
+    "student-cooking",
+    "budget-meals",
+    "fridge-cleanout",
     "rice-cooker",
-    "grocery-calculator",
-    "food-allergies",
-    "food-safety"
+    "grocery-planner",
+    "food-safety",
+    "allergen-check",
+    "solo-cooking",
+    "bilingual",
+    "python-cli"
   ]
 }

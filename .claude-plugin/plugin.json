@@ -9,16 +9,23 @@
   "homepage": "https://github.com/yuzhang-zhong/liuzi-kitchen",
   "repository": "https://github.com/yuzhang-zhong/liuzi-kitchen",
   "keywords": [
+    "agent-skills",
     "agent-skill",
-    "cooking",
-    "student-meals",
-    "leftovers",
-    "fridge-recipes",
+    "claude-skill",
+    "copilot-skill",
+    "codex-skill",
+    "cursor-skill",
+    "meal-prep",
+    "student-cooking",
+    "budget-meals",
+    "fridge-cleanout",
     "rice-cooker",
-    "grocery-calculator",
-    "food-allergies",
+    "grocery-planner",
     "food-safety",
-    "budget-cooking"
+    "allergen-check",
+    "solo-cooking",
+    "bilingual",
+    "python-cli"
   ],
   "skills": [
     "./skills/liuzi-kitchen"

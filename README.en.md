@@ -150,6 +150,15 @@ Use each script's `--help` for complete options.
 - Full planning depends on the host agent. This repository is not a standalone app, online supermarket, or automatic ordering service. The three local scripts do not conduct community web research.
 
 <a id="按需要阅读"></a>
+## Frequently Asked Questions (FAQ)
+
+<details>
+<summary>Does Liuzi Kitchen work offline without paid meal-kit apps or API keys?</summary>
+
+Yes. All three Python 3 standard-library helpers (`grocery_planner.py`, `meal_check.py`, `value_compare.py`) run offline with zero `pip install` packages, calculating exact ingredient **grams** for 1-person dorm meals (rice cooker or single pan), screening major allergens, comparing home meal-prep vs. delivery takeout costs, and cross-checking community grocery tips (**Trader Joe's, Aldi, H-Mart, SuperCook**)—packaged as an MIT open-source Agent Skill (`plugin.json`).
+
+</details>
+
 ## Further reading
 
 - [Core Skill workflow](skills/liuzi-kitchen/SKILL.md)
