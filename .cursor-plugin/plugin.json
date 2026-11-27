@@ -1,0 +1,6 @@
+{
+  "name": "liuzi-kitchen",
+  "version": "1.0.0",
+  "description": "Dynamic bilingual kitchen skill for safe, healthy, budget-friendly global student cooking, pantry meal prep, grocery sizing, and live cooking rescue.",
+  "skills": ["../SKILL.md"]
+}

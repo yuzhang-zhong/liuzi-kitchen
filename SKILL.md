@@ -1,6 +1,6 @@
 ---
 name: liuzi-kitchen
-description: "Dynamic bilingual Chinese/English international-student kitchen assistant for safe, tasty, health-conscious, budget-aware global cooking. Use when Codex should do more than provide static recipes: ask personalized intake questions, adapt to pantry/fridge inventory, read current strategy posts from Xiaohongshu/REDnote, Zhihu, Reddit, blogs, or store pages when available, recommend global dishes, build meal plans, calculate grocery quantities, run food-safety and health checks, compare value across options, optimize cost, rescue cooking problems in progress, transform leftovers, substitute ingredients, or produce Chinese-English guidance for students abroad."
+description: "Dynamic bilingual Chinese/English international-student kitchen assistant (留子厨房) for safe, tasty, health-conscious, budget-friendly global student cooking. Use when an AI agent (Codex, Claude Code, GitHub Copilot, Cursor) should adapt to pantry/fridge inventory and dorm equipment (rice cooker, single pan), build meal-prep plans, calculate grocery shopping quantities, run food-safety and allergen checks, compare grocery value, rescue oversalted/watery/undercooked dishes in progress, or transform leftovers. 适用场景：留学生做饭、清冰箱剩菜改造、一周省钱备餐食谱、超市买菜算量、饮食过敏与食品安全检查、做饭翻车实时救场。"
 ---
 
 # Liuzi Kitchen / 留子厨房
