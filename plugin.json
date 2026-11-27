@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "liuzi-kitchen",
+  "description": "Bilingual international-student kitchen Agent Skill and Python stdlib helpers for dorm rice-cooker fridge leftovers, gram grocery math, allergen screening, and mid-cook rescue.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Yuzhang Zhong",
+    "url": "https://github.com/yuzhang-zhong"
+  },
+  "homepage": "https://github.com/yuzhang-zhong/liuzi-kitchen",
+  "repository": "https://github.com/yuzhang-zhong/liuzi-kitchen",
+  "license": "MIT",
+  "keywords": [
+    "cooking",
+    "student-meals",
+    "international-students",
+    "leftovers",
+    "fridge-recipes",
+    "rice-cooker",
+    "grocery-calculator",
+    "food-allergies",
+    "food-safety"
+  ]
+}
