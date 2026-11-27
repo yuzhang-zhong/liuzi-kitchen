@@ -18,7 +18,7 @@ A bilingual Agent Skill and Python helper for international students cooking on 
 
 </div>
 
-> **一句话速览 / Quick answer：** `liuzi-kitchen`（留子厨房）是专为出国读书留学生与独居做饭设计的双语 AI 厨房技能（Agent Skill）与 Python 工具：只有一口电饭煲或平底锅，也能按冰箱剩菜凑出便宜健康的菜谱、算清超市买菜克数、核查食物过敏原与食品安全，遇到菜炒太咸、水多或半生不熟还能实时指导补救。 / An installable Agent Skill for college students living abroad to cook cheap, safe meals from whatever is left in the fridge using a rice cooker or one pan, calculate shopping amounts, check food allergies, and save a dish if you added too much salt.
+> **一句话速览 / Quick answer：** `liuzi-kitchen`（留子厨房）是专为出国读书留学生与独居做饭设计的双语 AI 厨房技能（Agent Skill）与 Python 工具：只有一口电饭煲或平底锅，也能按冰箱剩菜凑出便宜健康的菜谱、算清超市买菜克数、核查食物过敏原与食品安全，遇到菜炒太咸、水多或半生不熟还能实时指导补救。 / An installable Agent Skill for college students living abroad to cook cheap, safe meals from whatever is left in the fridge using a rice cooker or one pan, calculate gram-level grocery shopping amounts, check food allergies/allergens, and rescue oversalted dishes if you added too much salt.
 
 一口锅、一个电饭煲、共用冰箱，和不想再浪费的半颗白菜。留子厨房由 **Codex Skill 和三个 Python 小工具**组成，从人数、库存、过敏限制、时间与预算出发，帮你安排采购和做饭，也能在情况变化时接着调整。
 
