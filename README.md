@@ -8,7 +8,8 @@
 
 **先看冰箱、预算和厨具，再决定今天吃什么。**
 
-A bilingual Agent Skill (Codex, Claude Code, GitHub Copilot, Cursor) and Python toolkit for budget-friendly international-student meal planning, pantry/leftover cooking, grocery sizing, and food-safety checks.
+帮留学生清冰箱剩菜做饭、控预算一周备餐、算超市买菜分量、检查饮食过敏原与食品安全、还能做饭翻车救场的双语 AI 厨房 Skill。<br>
+A bilingual Agent Skill and Python helper for international students cooking on a budget: leftover fridge/pantry meal plans with a rice cooker or single pan, grocery quantities, allergen & food-safety checks, and live cooking rescue.
 
 [![Codex Skill](https://img.shields.io/badge/Agent-Codex_Skill-2563eb)](SKILL.md)
 [![Python](https://img.shields.io/badge/3_个工具-Python_标准库-3776AB)](#三个可以独立运行的小工具)
