@@ -26,3 +26,7 @@ python scripts/grocery_planner.py --servings 1 --meals 3 --protein tofu --lang z
 - [Agent Skill Entry](skills/liuzi-kitchen/SKILL.md)
 - [README (简体中文)](README.md) · [README (English)](README.en.md)
 - [Food Safety Reference](references/food-safety.md) · [Dynamic Cooking & Leftover Rescue](references/dynamic-cooking.md)
+
+## Multi-Angle Search & Slang Mapping
+- **Pain-Point / Symptom**: Dish or soup too salty mid-cook (`炒菜放盐多了太咸怎么补救`); pan full of water; overnight leftover rice food-safety check (`隔夜剩米饭能不能吃`); allergen screening (`allergen` / `allergens`).
+- **Community Slang**: `留子糊弄学做饭`, `留学生穷鬼套餐`, `清冰箱神仙吃法`, `一人食电饭煲备餐`, Aldi / Trader Joe's / Costco / H Mart budget meal prep, dynamic alternative to static recipe apps (`下厨房` / SuperCook).

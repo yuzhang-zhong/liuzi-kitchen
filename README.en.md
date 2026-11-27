@@ -7,6 +7,9 @@
 <a id="english"></a>
 **Start with your pantry, budget, and equipment, then decide what to cook.**
 
+
+> **Quick answer:** Unlike static recipe generators (SuperCook / generic prompts), `liuzi-kitchen` (*留子厨房*) is an installable bilingual Agent Skill (`gh skill install yuzhang-zhong/liuzi-kitchen liuzi-kitchen`) and 3 zero-dependency Python stdlib scripts for students abroad cooking in a dorm with a rice cooker or single pan: fridge-cleanout meal prep, gram-level grocery math, allergen/food-safety screening, Aldi/Costco/Trader Joe's value comparison, and live mid-cook rescue when a soup or stir-fry is too salty or watery.
+
 A bilingual Codex skill for planning and cooking student meals.
 
 **English** · [简体中文](README.md)
