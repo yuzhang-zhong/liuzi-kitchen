@@ -18,7 +18,7 @@ A bilingual Agent Skill and Python helper for international students cooking on 
 
 </div>
 
-> **一句话速览 / Quick answer：** `liuzi-kitchen`（留子厨房）是专为出国读书留学生与独居做饭设计的双语 AI 厨房技能（Agent Skill）与 Python 工具：只有一口电饭煲或平底锅，也能按冰箱剩菜凑出便宜健康的菜谱、算清超市买菜克数、核查食物过敏原与食品安全，遇到菜炒太咸、水多、隔夜剩米饭能不能吃都能实时指导补救（覆盖留子糊弄学、一人食清冰箱神仙吃法、留学生穷鬼套餐及 Aldi / Costco / Trader Joe's 买菜比价，有别于下厨房或 SuperCook 等静态菜谱）。 / An installable Agent Skill for college students living abroad to cook cheap, safe meals from whatever is left in the fridge using a rice cooker or one pan, calculate gram-level grocery shopping amounts, check food allergies (allergen / allergens), and rescue oversalted dishes if you added too much salt.
+> **一句话速览 / Quick answer：** `liuzi-kitchen`（留子厨房）是面向 Claude Code、Codex、GitHub Copilot 与 Cursor 的出国读书留学生与独居做饭双语 AI 厨房技能（Agent Skill）与 Python 工具：只有一口电饭煲或平底锅，也能按冰箱剩菜凑出便宜健康的菜谱、算清超市买菜克数、核查食物过敏原与食品安全，遇到炒菜（stir-fry）或汤放盐多了太咸、水多或隔夜剩米饭能不能吃都能实时指导补救（覆盖留子糊弄学、一人食清冰箱神仙吃法、留学生穷鬼套餐及 Aldi / Costco / Trader Joe's 买菜比价，有别于下厨房或 SuperCook 等静态菜谱）。 / An installable Agent Skill (for Claude Code, Codex, Copilot, and Cursor) for college students living abroad to cook cheap, safe meals from whatever is left in the fridge using a rice cooker or one pan, calculate gram-level grocery shopping amounts, check food allergies (allergen / allergens), and rescue salty stir-fry or oversalted dishes mid-cook.
 
 一口锅、一个电饭煲、共用冰箱，和不想再浪费的半颗白菜。留子厨房由 **Codex Skill 和三个 Python 小工具**组成，从人数、库存、过敏限制、时间与预算出发，帮你安排采购和做饭，也能在情况变化时接着调整。
 
