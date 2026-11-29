@@ -21,7 +21,15 @@
     "grocery-calculator",
     "food-allergies",
     "food-safety",
-    "budget-cooking"
+    "budget-cooking",
+    "student-cooking",
+    "budget-meal-prep",
+    "fridge-clearing",
+    "dorm-cooking",
+    "bilingual-cooking",
+    "claude-code",
+    "cursor-skill",
+    "openclaw"
   ],
   "pi": {
     "skills": [

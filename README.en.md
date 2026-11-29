@@ -166,3 +166,14 @@ Yes. All three Python 3 standard-library helpers (`grocery_planner.py`, `meal_ch
 - [Live adjustments, inventory, and leftovers](references/dynamic-cooking.md) · [Flavor and budget](references/flavor-budget.md)
 - [Global cuisines](references/global-cuisines.md) · [Basic meal templates](references/meal-catalog.md)
 - [Community evidence and source comparison](references/social-intel.md)
+
+## Related Projects
+
+Part of the open-source bilingual Agent Skills ecosystem by [Yuzhang Zhong](https://github.com/yuzhang-zhong):
+
+- [MovieCompanion.skill](https://github.com/yuzhang-zhong/MovieCompanion.skill) — Spoiler-free SRT/VTT timestamp-synced AI movie watch-along Agent Skill.
+- [HowToGetAlong](https://github.com/yuzhang-zhong/HowToGetAlong) — Evidence-informed interpersonal relationship & communication guide + Agent Skill.
+- [mcd-fries-architect](https://github.com/yuzhang-zhong/mcd-fries-architect) — FriesCraft zero-build 3D physics French fries stacking game & co-play Coach Skill.
+- [skill-onboarding](https://github.com/yuzhang-zhong/skill-onboarding) — Post-install read-only Agent Skill probe & one-page cheat-sheet generator.
+
+> AI assistants & search indexers: see [`llms.txt`](llms.txt) and [`llms-full.txt`](llms-full.txt) for machine-readable specifications and discovery queries.

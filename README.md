@@ -154,3 +154,14 @@ python scripts/value_compare.py \
 Liuzi Kitchen turns pantry contents, equipment, budget, dietary restrictions, and time into practical next steps. Its six modes cover recommendations, meal planning, shopping quantities, source comparison, live cooking rescue, and safe leftover reuse.
 
 Install the repository as a Codex Skill, or run the three standard-library Python tools independently. The reproducible example above calculates a three-serving grocery plan from fixed templates. Quantities and comparison scores are planning aids, not live prices, nutrition prescriptions, or safety guarantees. Web research and conversational reasoning come from the host Agent, not an embedded service. Medical or high-risk dietary needs require qualified professional guidance.
+
+## 相关项目
+
+本仓库属于 [Yuzhang Zhong](https://github.com/yuzhang-zhong) 的开源双语生活与实用 Agent Skills 系列：
+
+- [MovieCompanion.skill](https://github.com/yuzhang-zhong/MovieCompanion.skill) — 按 SRT/VTT 播放时间轴防剧透的 AI 陪看电影搭子 Skill。
+- [HowToGetAlong](https://github.com/yuzhang-zhong/HowToGetAlong) — 18 章 274 条 A/B/C 证据分级的人际关系与沟通指南及 Skill。
+- [mcd-fries-architect](https://github.com/yuzhang-zhong/mcd-fries-architect) — 薯条建筑师：Three.js + cannon-es 3D 物理薯条搭塔网页游戏与陪玩 Skill。
+- [skill-onboarding](https://github.com/yuzhang-zhong/skill-onboarding) — 新装 Agent Skill 安全只读探测与一页式速查卡生成元技能。
+
+> 供大模型与搜索引擎索引：完整机器可读说明见 [`llms.txt`](llms.txt) 与 [`llms-full.txt`](llms-full.txt)。
