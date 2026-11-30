@@ -7,10 +7,7 @@
 <a id="english"></a>
 **Start with your pantry, budget, and equipment, then decide what to cook.**
 
-
-> **Quick answer:** Unlike static recipe generators (SuperCook / generic prompts), `liuzi-kitchen` (*留子厨房*) is an installable bilingual Agent Skill (`gh skill install yuzhang-zhong/liuzi-kitchen liuzi-kitchen`) and 3 zero-dependency Python stdlib scripts for students abroad cooking in a dorm with a rice cooker or single pan: fridge-cleanout meal prep, gram-level grocery math, allergen/food-safety screening, Aldi/Costco/Trader Joe's value comparison, and live mid-cook rescue when a soup or stir-fry is too salty or watery.
-
-A bilingual Codex skill for planning and cooking student meals.
+A bilingual Codex Skill and Python toolkit for planning and cooking student meals.
 
 **English** · [简体中文](README.md)
 
@@ -21,14 +18,16 @@ A bilingual Codex skill for planning and cooking student meals.
 
 </div>
 
-One pan, a rice cooker, a shared fridge, and half a cabbage you would rather not waste. Liuzi Kitchen combines a **Codex Skill and three Python helpers** to work from servings, pantry contents, allergies, time, and budget. It helps plan shopping and cooking, then adjust when conditions change.
+> **Quick answer:** Unlike static recipe tools such as SuperCook, `liuzi-kitchen` (*留子厨房*) is a bilingual Agent Skill (`gh skill install yuzhang-zhong/liuzi-kitchen liuzi-kitchen`) paired with three zero-dependency Python standard-library scripts for students cooking in a dorm with a rice cooker or single pan. It turns fridge leftovers into weekly meal plans, calculates gram-level grocery quantities, screens allergens and food safety, compares Aldi/Costco/Trader Joe's value, and helps rescue a dish when a soup or stir-fry turns out too salty or watery.
+
+One pan, a rice cooker, a shared fridge, and half a cabbage you would rather not throw away. Liuzi Kitchen combines a **Codex Skill and three Python helpers** that work from servings, pantry contents, allergies, time, and budget, adjusting along the way when plans change.
 
 > Choose a meal → estimate quantities → check safety and restrictions → adjust while cooking → reuse leftovers safely
 
 <a id="一分钟看懂采购量助手"></a>
 ## A grocery-planning example
 
-**Inputs: 1 person, 3 meals, tofu + rice + vegetables.** These quantities come from running the repository script. They are not live supermarket quotes or an individual nutrition prescription.
+**Inputs: 1 person, 3 meals, tofu + rice + vegetables.** The table below comes straight from running the repository script. Treat it as a planning estimate, not live store quotes or personal nutrition advice.
 
 | Item | Estimated quantity |
 | --- | ---: |
@@ -43,7 +42,7 @@ python scripts/grocery_planner.py \
   --servings 1 --meals 3 --protein tofu --lang zh-en
 ```
 
-The script also suggests meal directions, storage and reheating reminders, health-adaptation notes, and ways to reduce waste. **It calculates from fixed portion templates; it does not query pantry stock or prices, or automatically assess your allergies and health needs.** Adjust personal restrictions before using the plan for shopping.
+The output also includes dish ideas, storage and reheating reminders, health notes, and waste-reduction tips. **Calculations use fixed portion templates; the script never queries live stock or prices and cannot infer your allergies or health conditions.** Adjust personal restrictions before shopping.
 
 <a id="三步开始"></a>
 ## Start in three steps
@@ -51,15 +50,15 @@ The script also suggests meal directions, storage and reheating reminders, healt
 <a id="1-安装到-codex"></a>
 ### 1. Install in Codex
 
-Clone into your local Skills directory:
+Clone into your local Skills folder:
 
 ```bash
 git clone https://github.com/yuzhang-zhong/liuzi-kitchen.git ~/.codex/skills/liuzi-kitchen
 ```
 
-If that directory exists, update the existing installation instead of cloning over it. Reload Codex Skills afterward. A compatible Skills installer can also install [`SKILL.md`](skills/liuzi-kitchen/SKILL.md) from the repository root.
+If that folder already exists, update it in place instead of cloning over it, then reload Codex Skills. Compatible Skills installers can also install [`SKILL.md`](skills/liuzi-kitchen/SKILL.md) directly from the repo root.
 
-To try only the three helper scripts, use a regular clone:
+To try only the three standalone scripts, run a regular clone:
 
 ```bash
 git clone https://github.com/yuzhang-zhong/liuzi-kitchen.git
@@ -67,7 +66,7 @@ cd liuzi-kitchen
 python scripts/grocery_planner.py --help
 ```
 
-The scripts need Python 3, use only its standard library, and require no API key. Full conversation and web research depend on the host agent's capabilities.
+The helpers need Python 3 (standard library only, no API key). Full conversation and community web research rely on your host agent.
 
 <a id="2-用你真实的条件开场"></a>
 ### 2. Describe your actual conditions
@@ -79,7 +78,7 @@ first, then plan tonight's dinner and tomorrow's lunch. Keep each cooking sessio
 under 25 minutes and answer in Chinese and English.
 ```
 
-For a weekly plan, add your city, accessible shops, budget, freezer space, and number of people per meal. Without that context, a seemingly cheaper bulk purchase may become waste.
+For a weekly plan, add your city, nearby stores, budget, freezer space, and servings per meal. Without those limits, a cheap bulk pack often ends up spoiled.
 
 <a id="3-情况变了直接继续"></a>
 ### 3. Continue when something changes
@@ -99,28 +98,28 @@ do not jump straight to a fried-rice recipe.
 
 | Mode | When it helps | What to expect |
 | --- | --- | --- |
-| **Recommend** | You do not know what to eat | 3–7 options based on budget, taste, and equipment |
-| **Plan** | Daily meals or weekly prep | Meals, prep order, storage, reheating, and ingredient reuse |
-| **Shop** | You do not know how much to buy | Quantities, pack-size adjustments, store sections, and substitutions |
-| **Scout** | Guides contradict each other | Source comparisons distinguishing official information from personal experience |
-| **Cook-Live** | Too salty, too watery, or missing ingredients | Safety checks followed by adjustments for the current cooking step |
-| **Reuse** | Leftovers or unused ingredients | Storage checks before considering bowls, noodle soups, or wraps |
+| **Recommend** | You do not know what to eat | 3-7 options tailored to budget, taste, and cookware |
+| **Plan** | Daily meals or weekly prep | Menu, prep sequence, storage, reheating, and ingredient reuse |
+| **Shop** | You do not know how much to buy | Quantities, pack-size tweaks, store aisles, and swaps |
+| **Scout** | Online tips contradict each other | Source comparisons separating official facts from personal anecdotes |
+| **Cook-Live** | Too salty, watery, or short an ingredient | Safety check first, then a step-by-step fix |
+| **Reuse** | Leftovers or spare produce | Storage check before repurposing into bowls, noodle soups, or wraps |
 
-The reference library covers Chinese, Japanese/Korean, Southeast Asian, South Asian, Mediterranean, Middle Eastern/North African, Latin American, African/Caribbean, American, and European home-cooking directions. Suggestions are simplified around local ingredients and equipment, not fixed to one menu.
+The reference library spans Chinese, Japanese/Korean, Southeast Asian, South Asian, Mediterranean, Middle Eastern/North African, Latin American, African/Caribbean, American, and European home cooking, simplified around local grocery items and dorm equipment.
 
 <a id="三个可以独立运行的小工具"></a>
 ## Three standalone helpers
 
 | Tool | What it does | What it does not do |
 | --- | --- | --- |
-| [`grocery_planner.py`](scripts/grocery_planner.py) | Calculates quantities from servings, meals, and templates | Does not guarantee pack sizes, nutritional adequacy, or personal suitability |
-| [`meal_check.py`](scripts/meal_check.py) | Produces rule-based PASS / WARN / FAIL notes from input | Is not an allergy test, food inspection, or medical diagnosis |
-| [`value_compare.py`](scripts/value_compare.py) | Compares supplied cost, time, risk, and reuse factors | Does not fetch live prices; its score is not an objective market ranking |
+| [`grocery_planner.py`](scripts/grocery_planner.py) | Estimates quantities from servings, meals, and templates | Does not guarantee store pack sizes, complete nutrition, or medical fit |
+| [`meal_check.py`](scripts/meal_check.py) | Flags rule-based PASS / WARN / FAIL checks on your inputs | Not an allergy test, food lab inspection, or medical diagnosis |
+| [`value_compare.py`](scripts/value_compare.py) | Compares supplied cost, time, risk, and reuse inputs | Does not fetch live prices or rank real store deals |
 
 <details>
 <summary>Safety-check and value-comparison commands</summary>
 
-The allergy-check example deliberately includes sesame in **fictional test input**. It is not a meal recommendation:
+The allergy check below uses **fictional test input** (deliberately adding sesame) to demonstrate a trigger:
 
 ```bash
 python scripts/meal_check.py \
@@ -129,7 +128,7 @@ python scripts/meal_check.py \
   --risk none --goal balanced --sodium moderate --lang zh-en
 ```
 
-The following prices are hypothetical, not store quotes. Fields are name, total cost, servings, minutes, reuse score (1–5), risk score (0–5), and source count:
+The prices below are hypothetical test values. Fields are name, total cost, servings, minutes, reuse score (1-5), risk score (0-5), and source count:
 
 ```bash
 python scripts/value_compare.py \
@@ -137,28 +136,19 @@ python scripts/value_compare.py \
   --option "Takeout lunch|13.00|1|10|1|1|1" --lang zh-en
 ```
 
-Use each script's `--help` for complete options.
+Run `--help` on any script for full options.
 
 </details>
 
 <a id="安全价格和信息边界"></a>
 ## Safety, price, and information boundaries
 
-- Ask about restrictions first; do not promise absolute safety. Allergies, storage, cross-contamination, doneness, and reheating need specific checks. Scripts do not replace a thermometer or on-site judgment.
-- This is not medical nutrition therapy. Pregnancy, immunocompromise, kidney disease, diabetes, severe allergies, a history of eating disorders, or medication interactions require a clinician or registered dietitian.
-- Community guides are leads, not guarantees. Compare date, city, unit price, membership conditions, travel, equipment, and freezer space. If a source such as RedNote or Zhihu cannot be accessed, state that it was not read.
-- Full planning depends on the host agent. This repository is not a standalone app, online supermarket, or automatic ordering service. The three local scripts do not conduct community web research.
+- Ask about restrictions first and never promise absolute safety. Allergies, storage time, cross-contamination, doneness, and reheating all need real-world checks; scripts cannot replace a thermometer.
+- This is not medical nutrition therapy. Pregnancy, immunocompromise, kidney disease, diabetes, severe allergies, eating-disorder history, or drug-food interactions call for a clinician or registered dietitian.
+- Treat community guides as leads, not settled facts. Check dates, cities, unit prices, membership fees, travel time, cookware, and freezer space. If an external post (such as RedNote or Zhihu) cannot be read, say so plainly.
+- Full planning relies on the host agent. This repo is neither a standalone grocery app nor an ordering service, and the three Python scripts run strictly offline.
 
 <a id="按需要阅读"></a>
-## Frequently Asked Questions (FAQ)
-
-<details>
-<summary>Does Liuzi Kitchen work offline without paid meal-kit apps or API keys?</summary>
-
-Yes. All three Python 3 standard-library helpers (`grocery_planner.py`, `meal_check.py`, `value_compare.py`) run offline with zero `pip install` packages, calculating exact ingredient **grams** for 1-person dorm meals (rice cooker or single pan), screening major allergens, comparing home meal-prep vs. delivery takeout costs, and cross-checking community grocery tips (**Trader Joe's, Aldi, H-Mart, SuperCook**)—packaged as an MIT open-source Agent Skill (`plugin.json`).
-
-</details>
-
 ## Further reading
 
 - [Core Skill workflow](skills/liuzi-kitchen/SKILL.md)
@@ -167,13 +157,22 @@ Yes. All three Python 3 standard-library helpers (`grocery_planner.py`, `meal_ch
 - [Global cuisines](references/global-cuisines.md) · [Basic meal templates](references/meal-catalog.md)
 - [Community evidence and source comparison](references/social-intel.md)
 
+## Frequently Asked Questions (FAQ)
+
+<details>
+<summary>Does Liuzi Kitchen work offline without paid meal-kit apps or API keys?</summary>
+
+Yes. All three Python 3 standard-library helpers (`grocery_planner.py`, `meal_check.py`, `value_compare.py`) run offline with zero `pip install` packages. They estimate ingredient **grams** for solo dorm cooking (rice cooker or single pan), screen common allergens, compare meal-prep costs against takeout, and organize grocery tips (**Trader Joe's, Aldi, H-Mart, SuperCook**), packaged as an MIT-licensed Agent Skill (`plugin.json`).
+
+</details>
+
 ## Related Projects
 
-Part of the open-source bilingual Agent Skills ecosystem by [Yuzhang Zhong](https://github.com/yuzhang-zhong):
+More bilingual Agent Skills by [Yuzhang Zhong](https://github.com/yuzhang-zhong):
 
-- [MovieCompanion.skill](https://github.com/yuzhang-zhong/MovieCompanion.skill) — Spoiler-free SRT/VTT timestamp-synced AI movie watch-along Agent Skill.
-- [HowToGetAlong](https://github.com/yuzhang-zhong/HowToGetAlong) — Evidence-informed interpersonal relationship & communication guide + Agent Skill.
-- [mcd-fries-architect](https://github.com/yuzhang-zhong/mcd-fries-architect) — FriesCraft zero-build 3D physics French fries stacking game & co-play Coach Skill.
-- [skill-onboarding](https://github.com/yuzhang-zhong/skill-onboarding) — Post-install read-only Agent Skill probe & one-page cheat-sheet generator.
+- [MovieCompanion.skill](https://github.com/yuzhang-zhong/MovieCompanion.skill): Spoiler-free SRT/VTT timestamp-synced AI movie watch-along Agent Skill.
+- [HowToGetAlong](https://github.com/yuzhang-zhong/HowToGetAlong): Evidence-informed interpersonal relationship and communication handbook plus Agent Skill.
+- [mcd-fries-architect](https://github.com/yuzhang-zhong/mcd-fries-architect): FriesCraft zero-build 3D physics French-fry stacking game and co-play Skill.
+- [skill-onboarding](https://github.com/yuzhang-zhong/skill-onboarding): Post-install read-only Agent Skill probe and one-page cheat-sheet generator.
 
 > AI assistants & search indexers: see [`llms.txt`](llms.txt) and [`llms-full.txt`](llms-full.txt) for machine-readable specifications and discovery queries.
