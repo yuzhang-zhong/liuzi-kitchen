@@ -17,7 +17,7 @@
 
 一口平底锅、一个电饭煲、合租共用冰箱，加上不想继续放烂的半颗白菜。
 
-多数菜谱默认你调料齐全、锅具够用、时间充裕，实际在海外留学或独居做饭时，真正卡住人的往往是「这点剩菜还能配什么」「一个人买菜买多少才不浪费」「炒咸了怎么救」。留子厨房把 Codex Skill 和三个零依赖的 Python 小工具合在一起，从人数、冰箱库存、过敏限制、时间和预算出发，陪你把一顿饭从想菜、买菜一直照顾到剩菜复用。
+多数菜谱默认你调料齐全、锅具够用、时间充裕，实际海外留学生或独居做饭时，真正卡住人的往往是清冰箱凑一顿饭、按克算买菜免得大包装放坏、炒菜太咸救场，以及判断隔夜饭安全。留子厨房把双语 Agent Skill（兼容 Codex、Claude Code 等）和三个零依赖的 Python 小工具合在一起，哪怕只有电饭煲和平底锅，也能从人数、冰箱库存、过敏限制、时间和预算出发，陪你把一顿饭从日常备餐、买菜一直照顾到剩菜复用。
 
 > 想好吃什么 → 算清买多少 → 检查安全与限制 → 做饭中调整 → 安全地复用剩菜
 
@@ -31,10 +31,10 @@
 | --- | --- | --- |
 | **Recommend · 推荐** | 不知道吃什么 | 结合预算、口味与厨具的 3 到 7 个方案 |
 | **Plan · 计划** | 一日餐或一周备餐 | 菜单、备餐顺序、储存复热与食材复用 |
-| **Shop · 买菜** | 不知道买多少 | 采购克数、包规调整、超市分区与替换建议 |
+| **Shop · 买菜** | 不知道买多少 | 按克算买菜、包规调整、超市分区与替换建议 |
 | **Scout · 攻略侦察** | 网上攻略说法打架 | 区分官方信息与个人经验的来源对比 |
-| **Cook-Live · 救场** | 太咸、水多、少调料 | 先查熟度与安全，再给当下这一步的补救 |
-| **Reuse · 再创造** | 有剩菜和边角料 | 先核查储存条件，再变身饭碗、汤面或卷饼 |
+| **Cook-Live · 救场** | 炒菜太咸救场、水多、少调料 | 先查熟度与安全，再给当下这一步的补救 |
+| **Reuse · 再创造** | 清冰箱剩菜、核查隔夜饭安全 | 先核查储存条件，再变身饭碗、汤面或卷饼 |
 
 菜系不限死在单一菜单上。参考库覆盖中式、日韩、东南亚、南亚、地中海、中东与北非、拉美、非洲与加勒比、美式及欧洲家常方向，并按本地超市常见食材和宿舍厨具做了简化。
 
@@ -134,6 +134,27 @@ python scripts/value_compare.py \
 - [动态救场、库存和剩菜](references/dynamic-cooking.md) · [调味与预算](references/flavor-budget.md)
 - [全球菜系](references/global-cuisines.md) · [基础菜品模板](references/meal-catalog.md)
 - [社区攻略证据与横向比较](references/social-intel.md)
+
+</details>
+
+<details>
+<summary>English overview & common scenarios</summary>
+
+### Bilingual International Student Budget Cooking & Rice-Cooker Skill
+
+**Liuzi Kitchen** (`liuzi-kitchen`) is a bilingual Chinese/English Agent skill and zero-dependency Python toolkit designed for international student solo living, dorm kitchens, and budget cooking with a single pan or rice-cooker setup.
+
+- **Fridge-cleanout & weekly meal prep**: Plan quick meals around whatever tofu, eggs, cabbage, or rice are left in a shared fridge without assuming a full pantry.
+- **Gram grocery math & allergen screening**: Run `grocery_planner` (`scripts/grocery_planner.py`) for portion-based gram grocery math, `meal_check` (`scripts/meal_check.py`) for rule-based allergen and balance checks, and `value_compare.py` to test whether bulk packs beat single portions once waste is counted.
+- **Mid-cook stir-fry rescue & leftover rice safety**: Step-by-step stir-fry rescue when a pan turns out too salty or watery, plus storage-time and temperature checks before reusing leftover rice.
+- **Zero-dependency Python helpers**: All three offline CLI scripts use only the Python 3 standard library and pair with Claude Code, Codex, Cursor, and GitHub Copilot.
+
+```bash
+gh skill install yuzhang-zhong/liuzi-kitchen liuzi-kitchen
+npx skills add https://github.com/yuzhang-zhong/liuzi-kitchen --skill liuzi-kitchen
+```
+
+Read the full English guide in [README.en.md](README.en.md) and the interactive worked example at [yuzhang-zhong.github.io/liuzi-kitchen](https://yuzhang-zhong.github.io/liuzi-kitchen/).
 
 </details>
 
