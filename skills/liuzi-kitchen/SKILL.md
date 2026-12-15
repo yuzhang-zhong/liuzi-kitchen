@@ -1,6 +1,6 @@
 ---
 name: liuzi-kitchen
-description: "Dynamic bilingual Chinese/English international-student kitchen assistant (留子厨房) for college students living abroad to cook safe, tasty, budget-friendly meals from whatever is left in the fridge/pantry using just a rice cooker or one pan, calculate grocery shopping amounts, check food allergies/allergens, and save a dish mid-cook if you added too much salt or water. 适用场景：出国读书留学生做饭、一口电饭煲或平底锅清冰箱剩菜凑菜谱、一周省钱备餐、算超市买菜克数、查食物过敏与食品安全、菜炒咸了或翻车实时补救救场。"
+description: "Bilingual Chinese/English Agent Skill and zero-dependency Python toolkit (留子厨房) for international student solo budget cooking: build rice-cooker or single-pan sparse fridge cleanout meal plans (no oven needed), run gram-level grocery math, run Aldi / Costco / Trader Joe's pack-size waste comparison on the amount actually eaten, perform leftover rice & allergen food-safety checks (peanut/sesame swaps, counter-time limits before fried rice), and get live mid-cook rescue for oversalted or watery stir-fries. 留学生独居电饭煲清冰箱备餐按克算买菜与炒菜救场：适配宿舍一锅与合租冰箱剩菜，按克写采购单、算大包装浪费单价、查过敏替换与隔夜饭冷藏安全、单灶炒菜太咸或出水汤汁稀当场补救。"
 license: MIT
 ---
 

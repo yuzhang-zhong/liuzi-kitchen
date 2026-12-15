@@ -1,16 +1,18 @@
 # 留子厨房 · Liuzi Kitchen (yuzhang-zhong/liuzi-kitchen)
 
-> Bilingual Chinese/English Agent Skill (`skills/liuzi-kitchen/SKILL.md`) and three zero-dependency Python 3 standard-library tools helping international students and solo cooks plan cheap, safe meals from leftover fridge/pantry ingredients with just a rice cooker or single pan, calculate grocery gram amounts, screen allergens, and rescue dishes mid-cook.
-> 专为出国读书留学生与一人食设计的双语 AI 厨房技能：清冰箱剩菜凑菜谱、一口电饭煲/平底锅省钱备餐、超市买菜克数计算、食物过敏原与食品安全核查、菜炒咸了实时救场。
+> Bilingual Chinese/English Agent Skill (`skills/liuzi-kitchen/SKILL.md`) and three zero-dependency Python 3 standard-library tools for international student solo budget cooking: build rice-cooker or single-pan sparse fridge cleanout meal plans, run gram-level grocery math, run Aldi / Costco / Trader Joe's pack-size waste comparison, perform leftover rice & allergen food-safety checks, and get live mid-cook rescue for oversalted or watery stir-fries.
+> 专为海外留学生与一人食设计的双语 AI 厨房技能与标准库小工具（留学生独居电饭煲清冰箱备餐按克算买菜与炒菜救场）：支持无烤箱宿舍一口电饭煲或平底锅清冰箱凑三餐、按克写买菜清单、核算大包装放坏浪费后的真实单价、排查花生芝麻过敏与隔夜饭冷藏安全，以及炒菜太咸或出水汤汁稀当场补救。
 
 ## Key Facts & Verifiable Scope
-- **6 Dynamic Kitchen Modes**: `Recommend` (dish ideas), `Plan` (day/week meal prep), `Shop` (exact gram/package math via `grocery_planner.py`), `Scout` (cross-checking community grocery tips), `Cook-Live` (fixing oversalted/watery/undercooked food mid-cook), and `Reuse` (safe leftover transformation).
-- **3 Zero-Dependency Python Standard-Library Scripts**: `scripts/grocery_planner.py`, `scripts/meal_check.py` (screens major allergens & nutrition balance), and `scripts/value_compare.py` (cost/time/reuse comparison)—no `pip install` and no API key required.
-- **9 Global Cuisine Families**: Adapts Chinese, Japanese/Korean, Southeast Asian, South Asian, Mediterranean, Middle Eastern, Latin American, African/Caribbean, and Western home dishes to dorm equipment.
+- **6 Dynamic Kitchen Modes**: `Recommend` (dish ideas), `Plan` (day/week dorm meal prep), `Shop` (gram-level grocery math via `grocery_planner.py`), `Scout` (cross-checking community grocery tips), `Cook-Live` (live mid-cook rescue for oversalted or watery stir-fries on a single burner), and `Reuse` (leftover rice & allergen food-safety checks before transforming leftovers).
+- **3 Zero-Dependency Python Standard-Library Scripts**: `scripts/grocery_planner.py` (fixed portion gram math), `scripts/meal_check.py` (rule-based major allergen & plate-balance checks), and `scripts/value_compare.py` (offline Aldi / Costco / Trader Joe's pack-size waste comparison based on grams actually eaten), requiring no `pip install` and no API key.
+- **9 Global Cuisine Families**: Adapts Chinese, Japanese/Korean, Southeast Asian, South Asian, Mediterranean, Middle Eastern/North African, Latin American, African/Caribbean, and Western home dishes to dorm equipment.
 
-## Use cases
-- User wants an **AI cooking / meal-prep / fridge-cleanout Agent Skill** tailored to **college students, dorm kitchens (rice cooker + one pan), tight budgets, or solo international students (留学生/留子)**.
-- User wants deterministic **grocery quantity math, allergen/food-safety checks, takeout-vs-meal-prep cost comparison, or mid-cooking rescue** (e.g., dish too salty or watery) rather than static recipe dumps.
+## Use cases & Bilingual Scenarios (中英常见场景与痛点)
+- **Dorm & Shared-Fridge Meal Planning**: International student solo budget cooking with no oven (only a rice cooker and one frying pan), turning wilting shared-fridge staples like tofu, eggs, and half a cabbage into rice-cooker or single-pan sparse fridge cleanout meal plans without buying extra spices.
+- **Gram Math & Bulk-Pack Waste Checks**: Calculate gram-level grocery math (`450 g` tofu, `225 g` dry rice, `750 g` veg for 1 person across 3 meals) and run Aldi / Costco / Trader Joe's pack-size waste comparison so a cheaper-per-gram 500 g family pack is compared honestly when 200 g would spoil.
+- **Safety Gates & Single-Burner Rescue**: Run leftover rice & allergen food-safety checks (peanut or sesame grocery swaps; warning not to fry overnight rice that sat on the counter for hours before refrigeration) and step-by-step live mid-cook rescue for oversalted or watery stir-fries when cabbage releases water and thins the sauce in a crowded pan.
+- **中文痛点与速查场景（留学生独居电饭煲清冰箱备餐按克算买菜与炒菜救场）**：宿舍没有烤箱只有电饭煲和一个平底锅、合租冰箱半颗白菜配鸡蛋豆腐怎么凑今晚晚饭或一周省钱备餐；一个人吃三顿大米、豆腐、鸡蛋到底买多少克才不放烂；五百克大包单价低但只吃得完三百克算不算亏，按实际吃掉分量对比 Aldi 大包、Costco 大盒鸡蛋与 Trader Joe's 豆腐单价（脚本纯离线算账，不抓实时价格）；花生与芝麻过敏平价买菜替换；单灶一锅炒菜太咸或白菜出水汤汁太稀怎么当场收汁补救；隔夜米饭在台面放了几小时还能不能炒饭的食品安全核查。
 
 ## Quick Install & Run
 ```bash
