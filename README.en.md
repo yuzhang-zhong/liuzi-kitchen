@@ -22,7 +22,7 @@ Most recipes assume a stocked pantry, plenty of cookware, and spare time. When y
 
 > Choose a meal → estimate quantities → check safety and restrictions → adjust while cooking → reuse leftovers safely
 
-[How much tofu and rice should one student buy for three meals?](https://yuzhang-zhong.github.io/liuzi-kitchen/)
+[Adjust the meal plan](https://yuzhang-zhong.github.io/liuzi-kitchen/#exhibit) · [Calculate a shopping list](https://yuzhang-zhong.github.io/liuzi-kitchen/#start)
 
 [Is a cheaper family pack worth it if some food goes to waste?](https://yuzhang-zhong.github.io/liuzi-kitchen/#unit-cost) A 300 g pack costs $3. A 500 g pack costs $4. At 300 g eaten, the larger pack costs $1 more for the same meals. At 400 g eaten, both cost $1 per 100 g used. The larger pack wins only above 400 g. Count the leftovers you expect to eat.
 
