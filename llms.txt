@@ -1,7 +1,16 @@
 # Liuzi Kitchen
 
-> Plan student meals around your pantry, equipment and budget. Liuzi Kitchen includes a bilingual Agent Skill and free local grocery and price calculators.
+> Plan meals for one and calculate groceries with a free Python tool. Try the three-meal tofu example, adjust servings and compare the result with your pantry.
 > 留子厨房把双语菜单规划和离线 Python 计算器放在一起。一个人吃三顿，按豆腐搭配米饭和蔬菜的示例，采购模板估算需要豆腐 450 克、干米 225 克、蔬菜 750 克。
+
+## Getting started
+
+- [Calculate groceries for three meals](https://yuzhang-zhong.github.io/liuzi-kitchen/#start)
+- [Meal planning guide](https://github.com/yuzhang-zhong/liuzi-kitchen/blob/main/README.en.md)
+
+Run this from the project folder with Python 3. No model account or API key is needed.
+
+The default plan estimates 450 g of tofu, 225 g of dry rice and 750 g of vegetables. Subtract what you already have. These are template quantities, not live store prices.
 
 ## Guides
 
