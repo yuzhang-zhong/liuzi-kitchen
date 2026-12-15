@@ -23,6 +23,8 @@
 
 [一个人做三顿饭，豆腐和米到底买多少？](https://yuzhang-zhong.github.io/liuzi-kitchen/zh/)
 
+[大包单价低就划算吗？](https://yuzhang-zhong.github.io/liuzi-kitchen/zh/#unit-cost) 假设 300 克卖 3 元，500 克卖 4 元。若只能用掉 300 克，同样几顿饭大包多花 1 元。把实际份数和复用机会填入 value_compare.py，价格自行提供。
+
 ## 六种模式，一套厨房
 
 | 模式 | 适合什么时候 | 你会拿到什么 |

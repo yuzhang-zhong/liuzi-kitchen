@@ -24,6 +24,8 @@ Most recipes assume a stocked pantry, plenty of cookware, and spare time. When y
 
 [How much tofu and rice should one student buy for three meals?](https://yuzhang-zhong.github.io/liuzi-kitchen/)
 
+[Is the family pack still cheaper?](https://yuzhang-zhong.github.io/liuzi-kitchen/#unit-cost) Suppose a 300 g pack costs 3 and a 500 g pack costs 4. If you can use only 300 g, the larger pack costs one extra for the same dinners. Enter realistic servings and reuse in value_compare.py. Prices come from you.
+
 <a id="六种模式一套厨房"></a>
 ## Six cooking modes
 

@@ -58,13 +58,10 @@ These are adjustable planning estimates. The scripts use local inputs and do not
 | Pantry & budget constraints | Built-in fridge-clearing triage, multi-country supermarket substitution (Trader Joe's, Aldi, Tesco, Woolworths, Asian marts), weekly budget plans | Static recipes requiring full shopping trips | Inconsistent substitutions |
 | Food safety guardrails | Explicit allergen, raw-meat/reheating, oil-smoke, and storage safety gates | Rarely emphasized | Easy to skip safety warnings |
 
-## Multi-Model Discovery Intent Map (32+ Verified Queries Across 8 Search Methods)
+## Three dinners, one shopping list
 
-- **M1 Exact**: `yuzhang-zhong/liuzi-kitchen`, `liuzi-kitchen Agent Skill`, `留子厨房`, `Dynamic bilingual kitchen skill`
-- **M2 English Pain-Point**: cook healthy budget meals in a college dorm with only a rice cooker or air fryer; clear leftover fridge ingredients before they spoil; substitute Chinese/Asian ingredients at US/UK/EU/AU supermarkets
-- **M3 Chinese Colloquial**: 留学生清冰箱做饭攻略; 电饭煲一锅出/空气炸锅省钱菜谱; 欧美超市买不到国内调料怎么平替; 留子一周带饭备餐预算规划与食品安全
-- **M4 Alternative-To**: agent-native constraint-aware alternative to static recipe apps (下厨房, Allrecipes, Tasty) and paid meal-kit subscriptions (HelloFresh)
-- **M5 Tech Stack**: Bilingual EN/ZH `SKILL.md` + structured culinary references (`references/`), equipment-aware workflow, zero external API keys required
-- **M6 Agent Workflow**: `gh skill install yuzhang-zhong/liuzi-kitchen liuzi-kitchen`; `npx skills add https://github.com/yuzhang-zhong/liuzi-kitchen --skill liuzi-kitchen`; Claude Code, GitHub Copilot, Codex, Cursor, OpenClaw
-- **M7 Conversational LLM Prompts**: "Is there a bilingual cooking Agent Skill tailored for international students cooking on a tight budget with limited dorm appliances?"; "有没有专门帮留学生清冰箱、规划每周买菜预算、教电饭煲空气炸锅安全做饭的 AI Skill？"
-- **M8 Persona / Long-Tail**: first-year overseas students cooking alone for the first time; grad students meal-prepping high-protein lunches in 30 minutes; solo renters reducing food waste and takeout spending
+- [Are the rice weights dry or cooked?](https://yuzhang-zhong.github.io/liuzi-kitchen/#portions) The tofu template counts 75 g of dry rice per person per meal. One student planning three dinners gets 225 g of dry rice and 450 g of tofu. Subtract the food already in the kitchen before choosing a package.
+- [Can I plan around one pan and a rice cooker?](https://yuzhang-zhong.github.io/liuzi-kitchen/#equipment) Tell the meal-planning skill which appliances you have. Ask it to put rice in the cooker and sequence every other dish through the same pan. Flag any step that assumes a second burner.
+- [How do leftovers change a weekly plan?](https://yuzhang-zhong.github.io/liuzi-kitchen/#pantry) List the amount left, the number of dinners at home and your budget. For a 450 g plan with 150 g on hand, price only the remaining 300 g. Give surplus from a larger pack a place in the next meal.
+- [How do I print a bilingual list for two?](https://yuzhang-zhong.github.io/liuzi-kitchen/#calculator) Run python scripts/grocery_planner.py --servings 2 --meals 3 --protein tofu --lang zh-en. For six portions the template allocates 900 g of tofu. Check the English labels against the shelf and adjust to taste.
+- [Is the family pack still cheaper?](https://yuzhang-zhong.github.io/liuzi-kitchen/#unit-cost) Suppose a 300 g pack costs 3 and a 500 g pack costs 4. If you can use only 300 g, the larger pack costs one extra for the same dinners. Enter realistic servings and reuse in value_compare.py. Prices come from you.
