@@ -15,3 +15,11 @@
 - [Read the price comparison tool](https://github.com/yuzhang-zhong/liuzi-kitchen/blob/80fb7c9b5700a6dea52306556edbc98d8d10392d/scripts/value_compare.py)
 
 These are adjustable planning estimates. The scripts use local inputs and do not check live supermarket prices or individual nutritional needs.
+
+## Three dinners, one shopping list
+
+- [Are the rice weights dry or cooked?](https://yuzhang-zhong.github.io/liuzi-kitchen/#portions)
+- [Can I plan around one pan and a rice cooker?](https://yuzhang-zhong.github.io/liuzi-kitchen/#equipment)
+- [How do leftovers change a weekly plan?](https://yuzhang-zhong.github.io/liuzi-kitchen/#pantry)
+- [How do I print a bilingual list for two?](https://yuzhang-zhong.github.io/liuzi-kitchen/#calculator)
+- [Is the family pack still cheaper?](https://yuzhang-zhong.github.io/liuzi-kitchen/#unit-cost)
