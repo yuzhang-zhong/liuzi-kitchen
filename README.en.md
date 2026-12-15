@@ -22,6 +22,8 @@ Most recipes assume a stocked pantry, plenty of cookware, and spare time. When y
 
 > Choose a meal → estimate quantities → check safety and restrictions → adjust while cooking → reuse leftovers safely
 
+[How much tofu and rice should one student buy for three meals?](https://yuzhang-zhong.github.io/liuzi-kitchen/en/)
+
 <a id="六种模式一套厨房"></a>
 ## Six cooking modes
 
