@@ -5,8 +5,8 @@
 
 ## Guides
 
-- [How much tofu and rice should one student buy for three meals?](https://yuzhang-zhong.github.io/liuzi-kitchen/en/)
-- [一个人做三顿饭，豆腐和米到底买多少？](https://yuzhang-zhong.github.io/liuzi-kitchen/)
+- [How much tofu and rice should one student buy for three meals?](https://yuzhang-zhong.github.io/liuzi-kitchen/)
+- [一个人做三顿饭，豆腐和米到底买多少？](https://yuzhang-zhong.github.io/liuzi-kitchen/zh/)
 - [GitHub README](https://github.com/yuzhang-zhong/liuzi-kitchen#readme)
 
 ## Sources
