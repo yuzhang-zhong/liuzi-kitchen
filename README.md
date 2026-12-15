@@ -138,25 +138,29 @@ python scripts/value_compare.py \
 </details>
 
 <details>
-<summary>常见场景问答与英文速览 · Bilingual Q&A & common scenarios</summary>
+<summary>Student rice-cooker budget cooking & sparse fridge meal plan · 留学生电饭煲清冰箱与买菜克数</summary>
 
-### 常见场景与问答（中文 Q&A）
+### 留学生电饭煲清冰箱、买菜克数与宿舍一锅救场（中文 Q&A）
 
+- **留学生电饭煲清冰箱、按克算买菜克数与宿舍一锅备餐怎么一步到位？**
+  围绕留学生电饭煲清冰箱与买菜克数核算，留子厨房支持没有烤箱只有平底锅和电饭煲的一周预算计划：合租冰箱快坏的菜先吃，半颗白菜配鸡蛋豆腐凑晚饭，按克算买菜克数与超市分区过敏替换，对比 Aldi 大包会不会浪费与 Trader Joe 豆腐值不值（大包装用不全反而不划算），并提供一个锅炒菜太咸当下补救、白菜出水汤汁太多汤汁稀怎么收，以及隔夜饭安全冷藏能否炒饭核查。
 - **没有烤箱、只有电饭煲和一个平底锅，怎么用合租冰箱里快坏的菜做今晚晚饭或早午晚三餐？**
   当宿舍厨房没有烤箱，只有一口锅和电饭煲（只有电饭煲和一个平底锅；或者一个人要做早午晚三餐却只能用电饭煲，再加冰箱里已经有的那些东西），同时独居预算紧、不额外再买调料时，留子厨房会先盘点合租冰箱里快坏的菜安排先吃。比如冰箱里有豆腐、鸡蛋和半颗白菜，今晚一个人能做什么？它可以用冰箱剩菜直接给出今晚晚饭能做哪一顿，也能把合租冰箱里快坏的菜排成三顿，方便下课后按步骤安全复热。
 - **三顿都是一个人吃，大米、豆腐和鸡蛋各该买多少克？Costco、Trader Joe 与 Aldi 大包怎么按实际吃掉核算？**
-  如果三顿都是一个人吃，大米（米）、豆腐和鸡蛋各该买多少克（到底买多少克），才不会剩下放坏？`scripts/grocery_planner.py` 会按固定份量模板帮你按克写购物单与采购单，免得合租冰箱里的菜放烂。买菜时，假如五百克包装单价更低，可我只能用掉三百克，到底该买哪一包才不亏？只吃得完三百克时，大包装用不全反而不划算（反而多花钱）；同理，Aldi 大包单价低会不会浪费、若一半放坏还划算吗？把你提供的数字填入离线脚本 `scripts/value_compare.py`，就能请按我这周真正吃得完的量，对 Costco 鸡蛋单价做核算、判断 Trader Joe 豆腐值不值（比较Costco大盒鸡蛋和Trader Joe小盒哪个划算，统一按实际吃掉的分量比单价；脚本纯离线计算模板数学，绝不抓取超市实时价格）。
+  如果三顿都是一个人吃，大米（米）、豆腐和鸡蛋各该买多少克（到底买多少克买菜克数），才不会剩下放坏？`scripts/grocery_planner.py` 会按固定份量模板帮你按克写购物单与采购单，免得合租冰箱里的菜放烂。买菜时，假如五百克包装单价更低，可我只能用掉三百克，到底该买哪一包才不亏？只吃得完三百克时，大包装用不全反而不划算（反而多花钱）；同理，Aldi 大包单价低会不会浪费、若一半放坏还划算吗？把你提供的数字填入离线脚本 `scripts/value_compare.py`，就能请按我这周真正吃得完的量，对 Costco 鸡蛋单价做核算、判断 Trader Joe 豆腐值不值（比较Costco大盒鸡蛋和Trader Joe小盒哪个划算，统一按实际吃掉的分量比单价；脚本纯离线计算模板数学，绝不抓取超市实时价格）。
 - **这盘炒菜太咸，或者白菜出水太多导致酱汁变稀，单灶一口锅中途怎么当场补救？**
   在宿舍一锅到底、做菜中途发现酱太稀且锅又挤，或者这盘炒菜太咸了、灶上只有一口锅（一个锅）现在不想重做，该怎么当场补救？又或者一道平底锅菜做到一半，白菜出了好多水（白菜出水、汤汁太多），导致汤汁稀、酱汁很稀（出水后酱汁变稀），在单灶单锅下怎么收（如何收汁）？`Cook-Live` 模式会先核查熟度与安全，再给当下这一步的单锅减咸或收汁做法。
 - **我对花生和芝麻过敏怎么替换买菜？隔夜米饭在台面放了几小时才进冰箱，今晚还能拿来炒饭吗？**
   如果我对花生和芝麻过敏（对花生和芝麻过敏需要替换买菜），询问能按Aldi常见食材把这份便宜采购单换掉吗？可用离线规则脚本 `scripts/meal_check.py` 筛查输入配料并搭配 Skill 给出平价替换食材（仅作模板规则提示，不能代替包装标签核查或医疗过敏诊断）。至于隔夜米饭冷藏后能否炒饭：剩饭必须及时冷藏才能考虑复热；如果昨天的米饭在台面上放了很久（在台面上放了几小时才进冰箱），问今晚还能拿来炒饭（还能不能拿来炒饭）时，`Reuse` 模式会优先指出室温久放的食品安全风险，绝不直接跳过核查给菜谱。
 
-### English overview & common scenarios (Q&A)
+### Student rice-cooker budget cooking & meal plan from a sparse fridge (English Q&A)
 
-**Liuzi Kitchen** (`liuzi-kitchen`) is a bilingual Chinese/English Agent skill and zero-dependency Python toolkit built for international students, solo renters, and dorm kitchens with no oven, just a frying pan and a rice cooker.
+**Liuzi Kitchen** (`liuzi-kitchen`) is a bilingual Chinese/English Agent skill and zero-dependency Python toolkit built for **student rice-cooker budget cooking**, international students, solo renters, and dorm kitchens with no oven, just a frying pan and a rice cooker, turning leftover pantry items into a **meal plan from a sparse fridge**.
 
+- **How does student rice-cooker budget cooking turn leftover ingredients into a meal plan from a sparse fridge?**
+  For student rice-cooker budget cooking across a dorm cooking plan week, generate a meal plan from a sparse fridge for rice cooker meals and fridge cleanout dinner ideas across three meals (using tofu, eggs, cabbage, and vegetables on your shopping list), run gram grocery math and allergen grocery swap checks, rescue an oversalted stir fry or watery stir fry with thin sauce, and check leftover rice safety before you reheat leftover rice safely tonight.
 - **How do I plan a fridge cleanout dinner from a sparse shared fridge on a tight budget?**
-  Whether you are a student or a solo renter under a tight weekly food budget, you can build a meal plan from a sparse fridge across a week of dorm meals using only a frying pan and rice cooker. If you want to cook tonight (or plan breakfast, lunch, and dinner for one person) with eggs, tofu, and half a cabbage left in a shared student fridge, the Skill suggests quick dorm pantry cleanout dinner ideas so wilting produce will not spoil or rot.
+  Whether you are a student doing rice-cooker budget meals or a solo renter under a tight weekly food budget, you can build a sparse-fridge meal plan across a week of dorm meals using only a frying pan and rice cooker. If you want to cook tonight (or plan breakfast, lunch, and dinner for one person) with eggs, tofu, and half a cabbage left in a shared student fridge, the Skill suggests quick dorm pantry cleanout dinner ideas so wilting produce will not spoil or rot.
 - **How many grams should one person buy, and when is a Costco, Trader Joe's, or Aldi bulk pack actually cheaper?**
   Wondering how many grams of rice, tofu, and eggs to buy for three solo meals on a one-person shopping list? Run `scripts/grocery_planner.py` for offline template gram math (it never scrapes live store prices). Use `scripts/value_compare.py` to compare Costco bulk eggs versus a Trader Joe (Trader Joe's) egg carton or tofu unit prices after waste, counting only the amount you will eat. A big pack is cheaper only if used: a five-hundred-gram pack or bigger Aldi bag of bulk rice versus waste may look cheaper per gram, yet if half will spoil and you eat only three hundred grams, eating three hundred grams means the larger pack costs more.
 - **How do peanut or sesame allergy swaps work at the store?**
