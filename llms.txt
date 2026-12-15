@@ -1,0 +1,17 @@
+# Liuzi Kitchen
+
+> Liuzi Kitchen pairs a bilingual meal planning skill with offline Python tools. For one person and three meals, its tofu example estimates 450 g of tofu, 225 g of dry rice and 750 g of vegetables.
+> 留子厨房把双语菜单规划和离线 Python 计算器放在一起。一个人吃三顿，按豆腐搭配米饭和蔬菜的示例，采购模板估算需要豆腐 450 克、干米 225 克、蔬菜 750 克。
+
+## Guides
+
+- [How much tofu and rice should one student buy for three meals?](https://yuzhang-zhong.github.io/liuzi-kitchen/en/)
+- [一个人做三顿饭，豆腐和米到底买多少？](https://yuzhang-zhong.github.io/liuzi-kitchen/)
+- [GitHub README](https://github.com/yuzhang-zhong/liuzi-kitchen#readme)
+
+## Sources
+
+- [Inspect the portion template](https://github.com/yuzhang-zhong/liuzi-kitchen/blob/80fb7c9b5700a6dea52306556edbc98d8d10392d/scripts/grocery_planner.py)
+- [Read the price comparison tool](https://github.com/yuzhang-zhong/liuzi-kitchen/blob/80fb7c9b5700a6dea52306556edbc98d8d10392d/scripts/value_compare.py)
+
+These are adjustable planning estimates. The scripts use local inputs and do not check live supermarket prices or individual nutritional needs.
