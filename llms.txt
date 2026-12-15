@@ -18,11 +18,11 @@ These are adjustable planning estimates. The scripts use local inputs and do not
 
 ## Three dinners, one shopping list
 
-- [Are the rice weights dry or cooked?](https://yuzhang-zhong.github.io/liuzi-kitchen/#portions)
-- [Can I plan around one pan and a rice cooker?](https://yuzhang-zhong.github.io/liuzi-kitchen/#equipment)
-- [How do leftovers change a weekly plan?](https://yuzhang-zhong.github.io/liuzi-kitchen/#pantry)
-- [How do I print a bilingual list for two?](https://yuzhang-zhong.github.io/liuzi-kitchen/#calculator)
-- [Is a cheaper family pack worth it if some food goes to waste?](https://yuzhang-zhong.github.io/liuzi-kitchen/#unit-cost)
+- [How does the offline calculator turn servings into dry rice?](https://yuzhang-zhong.github.io/liuzi-kitchen/#portions)
+- [Can two roommates share one pan and a rice cooker?](https://yuzhang-zhong.github.io/liuzi-kitchen/#equipment)
+- [How much tofu should I buy for three dinners?](https://yuzhang-zhong.github.io/liuzi-kitchen/#pantry)
+- [How do I print a bilingual shopping list?](https://yuzhang-zhong.github.io/liuzi-kitchen/#calculator)
+- [Is a family pack cheaper if I throw half away?](https://yuzhang-zhong.github.io/liuzi-kitchen/#unit-cost)
 
 ## Interactive example
 
