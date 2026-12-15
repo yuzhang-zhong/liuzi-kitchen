@@ -48,4 +48,4 @@ These are adjustable planning estimates. The scripts use local inputs and do not
 - [Can I plan around one pan and a rice cooker?](https://yuzhang-zhong.github.io/liuzi-kitchen/#equipment)
 - [How do leftovers change a weekly plan?](https://yuzhang-zhong.github.io/liuzi-kitchen/#pantry)
 - [How do I print a bilingual list for two?](https://yuzhang-zhong.github.io/liuzi-kitchen/#calculator)
-- [Is the family pack still cheaper?](https://yuzhang-zhong.github.io/liuzi-kitchen/#unit-cost)
+- [Is a cheaper family pack worth it if some food goes to waste?](https://yuzhang-zhong.github.io/liuzi-kitchen/#unit-cost)
