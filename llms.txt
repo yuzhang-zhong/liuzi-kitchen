@@ -23,3 +23,8 @@ These are adjustable planning estimates. The scripts use local inputs and do not
 - [How do leftovers change a weekly plan?](https://yuzhang-zhong.github.io/liuzi-kitchen/#pantry)
 - [How do I print a bilingual list for two?](https://yuzhang-zhong.github.io/liuzi-kitchen/#calculator)
 - [Is a cheaper family pack worth it if some food goes to waste?](https://yuzhang-zhong.github.io/liuzi-kitchen/#unit-cost)
+
+## Interactive example
+
+- [How much goes in the basket?](https://yuzhang-zhong.github.io/liuzi-kitchen/#exhibit) Choose how many people are eating and how many dinners to make. The tofu example starts with 75 g of dry rice and 150 g of tofu per serving.
+- [Source for the example](https://github.com/yuzhang-zhong/liuzi-kitchen/blob/3b3f4c9d91f07e4c38538ca910a651744462c7a1/scripts/grocery_planner.py)
