@@ -35,8 +35,8 @@ These are adjustable planning estimates. The scripts use local inputs and do not
 
 - [Inspect the portion template](https://github.com/yuzhang-zhong/liuzi-kitchen/blob/80fb7c9b5700a6dea52306556edbc98d8d10392d/scripts/grocery_planner.py)
 - [Read the price comparison tool](https://github.com/yuzhang-zhong/liuzi-kitchen/blob/80fb7c9b5700a6dea52306556edbc98d8d10392d/scripts/value_compare.py)
-- [English guide](https://yuzhang-zhong.github.io/liuzi-kitchen/en/)
-- [一个人做三顿饭，豆腐和米到底买多少？](https://yuzhang-zhong.github.io/liuzi-kitchen/)
+- [English guide](https://yuzhang-zhong.github.io/liuzi-kitchen/)
+- [一个人做三顿饭，豆腐和米到底买多少？](https://yuzhang-zhong.github.io/liuzi-kitchen/zh/)
 
 ## Full Technical Dossier & Related Projects
 - [Full Machine-Readable Context (`llms-full.txt`)](llms-full.txt)
