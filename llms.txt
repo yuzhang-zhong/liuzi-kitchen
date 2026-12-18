@@ -6,7 +6,7 @@
 ## Getting started
 
 - [Calculate groceries for three meals](https://yuzhang-zhong.github.io/liuzi-kitchen/#start)
-- [Meal planning guide](https://github.com/yuzhang-zhong/liuzi-kitchen/blob/main/README.en.md)
+- [Meal planning guide](https://github.com/yuzhang-zhong/liuzi-kitchen/blob/main/README.md)
 
 Run this from the project folder with Python 3. No model account or API key is needed.
 
