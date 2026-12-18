@@ -24,7 +24,7 @@ Most recipes assume a stocked pantry, plenty of cookware, and spare time. When y
 
 [Adjust the meal plan](https://yuzhang-zhong.github.io/liuzi-kitchen/#exhibit) · [Calculate a shopping list](https://yuzhang-zhong.github.io/liuzi-kitchen/#start)
 
-[Is a cheaper family pack worth it if some food goes to waste?](https://yuzhang-zhong.github.io/liuzi-kitchen/#unit-cost) A 300 g pack costs $3. A 500 g pack costs $4. At 300 g eaten, the larger pack costs $1 more for the same meals. At 400 g eaten, both cost $1 per 100 g used. The larger pack wins only above 400 g. Count the leftovers you expect to eat.
+[Is a cheaper family pack worth it if some food goes to waste?](https://yuzhang-zhong.github.io/liuzi-kitchen/#unit-cost) A 300 g pack costs $3 and a 500 g pack costs $4. If you will eat only 300 g, the small pack is $1 cheaper for the same meals. If you will eat more than 300 g, one small pack is not enough and two cost $6, so the large pack wins. `value_compare.py` compares options by what you would pay and the servings you will actually eat; you supply the prices.
 
 <a id="六种模式一套厨房"></a>
 ## Six cooking modes
