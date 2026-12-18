@@ -30,7 +30,7 @@ python scripts/grocery_planner.py --servings 1 --meals 3 --protein tofu --lang z
 
 ## Key Files
 - [Agent Skill Entry](skills/liuzi-kitchen/SKILL.md)
-- [README (简体中文)](README.md) · [README (English)](README.en.md)
+- [README (English)](README.md) · [README (简体中文)](README.zh-CN.md)
 - [Food Safety Reference](references/food-safety.md) · [Dynamic Cooking & Leftover Rescue](references/dynamic-cooking.md)
 
 ## How much tofu and rice should one student buy for three meals?
