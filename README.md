@@ -20,6 +20,10 @@ One pan, a rice cooker, a shared fridge, and half a cabbage you would rather not
 
 Most recipes assume a stocked pantry, plenty of cookware, and spare time. When you are studying abroad or cooking solo, the real headaches are simpler: what to make with whatever is wilting in the fridge, how much to buy for one person without spoiling half of it, and how to fix a pan that just went too salty. Liuzi Kitchen combines a Codex Skill with three zero-dependency Python helpers that start from servings, pantry contents, allergies, time, and budget, adjusting along the way when dinner goes off script.
 
+<img src="docs/shopping-list.webp" width="610" alt="Shopping list for one person and three tofu meals: 450 g tofu, 225 g dry rice, 750 g vegetables, plus sauce and oil" />
+
+<sub>Quantities from `grocery_planner.py`. It does not look up prices.</sub>
+
 > Choose a meal → estimate quantities → check safety and restrictions → adjust while cooking → reuse leftovers safely
 
 [Adjust the meal plan](https://yuzhang-zhong.github.io/liuzi-kitchen/#exhibit) · [Calculate a shopping list](https://yuzhang-zhong.github.io/liuzi-kitchen/#start)
