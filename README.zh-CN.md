@@ -1,15 +1,12 @@
 <div align="center">
 
-<img src="assets/icon.svg" alt="留子厨房图标" width="96" />
+<img src="assets/icon.svg" alt="留子厨房图标" width="144" />
 
 # 留子厨房 · Liuzi Kitchen
 
 **先看冰箱、预算和厨具，再决定今天吃什么。**
 
 [English](README.md) · **简体中文**
-
-<p align="center"><img src="docs/shopping-list.zh-CN.webp" width="100%" alt="一个人三顿豆腐饭的购物清单：豆腐 450 克、干米 225 克、蔬菜 750 克，旁边是算出它的命令"></p>
-<p align="center"><sub>自带脚本的输出。只估算用量，不查价格。</sub></p>
 
 [![Codex Skill](https://img.shields.io/badge/Agent-Codex_Skill-2563eb)](skills/liuzi-kitchen/SKILL.md)
 [![Python](https://img.shields.io/badge/3_个工具-Python_标准库-3776AB)](#独立工具与参考文档)
@@ -21,6 +18,10 @@
 一口平底锅、一个电饭煲、合租共用冰箱，加上不想继续放烂的半颗白菜。
 
 多数菜谱默认你调料齐全、锅具够用、时间充裕，实际海外留学生或独居做饭时，真正卡住人的往往是清冰箱凑一顿饭、按克算买菜免得大包装放坏、炒菜太咸救场，以及判断隔夜饭安全。留子厨房把双语 Agent Skill（兼容 Codex、Claude Code 等）和三个零依赖的 Python 小工具合在一起，哪怕只有电饭煲和平底锅，也能从人数、冰箱库存、过敏限制、时间和预算出发，陪你把一顿饭从日常备餐、买菜一直照顾到剩菜复用。
+
+<img src="docs/shopping-list.zh-CN.webp" width="610" alt="一个人三顿豆腐饭的购物清单：豆腐 450 克、干米 225 克、蔬菜 750 克，外加酱料和食用油" />
+
+<sub>`grocery_planner.py` 算出的采购量，不含价格。</sub>
 
 > 想好吃什么 → 算清买多少 → 检查安全与限制 → 做饭中调整 → 安全地复用剩菜
 

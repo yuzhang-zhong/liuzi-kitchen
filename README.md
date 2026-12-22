@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/icon.svg" alt="Liuzi Kitchen icon" width="96" />
+<img src="assets/icon.svg" alt="Liuzi Kitchen icon" width="144" />
 
 # Liuzi Kitchen · 留子厨房
 
@@ -8,9 +8,6 @@
 **Start with your fridge, budget, and cookware, then decide what to cook.**
 
 **English** · [简体中文](README.zh-CN.md)
-
-<p align="center"><img src="docs/shopping-list.webp" width="100%" alt="A shopping list for one person and three tofu meals, with 450 g tofu, 225 g dry rice and 750 g vegetables, next to the command that produced it"></p>
-<p align="center"><sub>Output of the bundled script. It estimates quantities and does not look up prices.</sub></p>
 
 [![Codex Skill](https://img.shields.io/badge/Agent-Codex_Skill-2563eb)](skills/liuzi-kitchen/SKILL.md)
 [![Python tools](https://img.shields.io/badge/3_tools-Python_stdlib-3776AB)](#standalone-tools-and-references)
@@ -22,6 +19,10 @@
 One pan, a rice cooker, a shared fridge, and half a cabbage you would rather not throw away.
 
 Most recipes assume a stocked pantry, plenty of cookware, and spare time. When you are studying abroad or cooking solo, the real headaches are simpler: what to make with whatever is wilting in the fridge, how much to buy for one person without spoiling half of it, and how to fix a pan that just went too salty. Liuzi Kitchen combines a Codex Skill with three zero-dependency Python helpers that start from servings, pantry contents, allergies, time, and budget, adjusting along the way when dinner goes off script.
+
+<img src="docs/shopping-list.webp" width="610" alt="Shopping list for one person and three tofu meals: 450 g tofu, 225 g dry rice, 750 g vegetables, plus sauce and oil" />
+
+<sub>Quantities from `grocery_planner.py`. It does not look up prices.</sub>
 
 > Choose a meal → estimate quantities → check safety and restrictions → adjust while cooking → reuse leftovers safely
 
