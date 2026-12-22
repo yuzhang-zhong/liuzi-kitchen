@@ -1,13 +1,14 @@
 <div align="center">
 
-<img src="assets/icon.svg" alt="Liuzi Kitchen icon" width="144" />
-
 # Liuzi Kitchen · 留子厨房
 
 <a id="english"></a>
 **Start with your fridge, budget, and cookware, then decide what to cook.**
 
 **English** · [简体中文](README.zh-CN.md)
+
+<p align="center"><img src="docs/shopping-list.webp" width="100%" alt="A shopping list for one person and three tofu meals, with 450 g tofu, 225 g dry rice and 750 g vegetables, next to a rice bowl with crisp tofu and bok choy"></p>
+<p align="center"><sub>Quantities from <code>grocery_planner.py</code>. The bowl is an illustration.</sub></p>
 
 [![Codex Skill](https://img.shields.io/badge/Agent-Codex_Skill-2563eb)](skills/liuzi-kitchen/SKILL.md)
 [![Python tools](https://img.shields.io/badge/3_tools-Python_stdlib-3776AB)](#standalone-tools-and-references)

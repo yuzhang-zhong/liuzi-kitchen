@@ -1,12 +1,13 @@
 <div align="center">
 
-<img src="assets/icon.svg" alt="留子厨房图标" width="144" />
-
 # 留子厨房 · Liuzi Kitchen
 
 **先看冰箱、预算和厨具，再决定今天吃什么。**
 
 [English](README.md) · **简体中文**
+
+<p align="center"><img src="docs/shopping-list.zh-CN.webp" width="100%" alt="一个人三顿豆腐饭的购物清单：豆腐 450 克、干米 225 克、蔬菜 750 克，旁边是一碗煎豆腐青菜盖饭"></p>
+<p align="center"><sub>用量是 <code>grocery_planner.py</code> 算出来的，盖饭是配图。</sub></p>
 
 [![Codex Skill](https://img.shields.io/badge/Agent-Codex_Skill-2563eb)](skills/liuzi-kitchen/SKILL.md)
 [![Python](https://img.shields.io/badge/3_个工具-Python_标准库-3776AB)](#独立工具与参考文档)
