@@ -1,0 +1,45 @@
+{
+  "name": "liuzi-kitchen",
+  "version": "1.0.0",
+  "description": "Bilingual international-student kitchen Agent Skill for budget fridge/pantry cooking with a rice cooker or single pan, grocery sizing, food-allergy checks, and oversalted-dish cooking rescue.",
+  "author": {
+    "name": "Yuzhang Zhong",
+    "url": "https://github.com/yuzhang-zhong"
+  },
+  "homepage": "https://github.com/yuzhang-zhong/liuzi-kitchen",
+  "repository": "https://github.com/yuzhang-zhong/liuzi-kitchen",
+  "license": "MIT",
+  "keywords": [
+    "codex-plugin",
+    "cooking",
+    "meal-planning",
+    "grocery",
+    "international-students",
+    "food-safety",
+    "bilingual"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Liuzi Kitchen",
+    "shortDescription": "Solo budget cooking for international students",
+    "longDescription": "Plan and fix everyday meals for one person living abroad: cook from whatever is left in the fridge with a rice cooker or one pan, work out how much to buy so less goes to waste, compare pack sizes at Aldi, Costco or Trader Joe's against what you will actually eat, check allergens and leftover rice safety, and rescue a dish that came out too salty. Works in Chinese or English. The helper scripts use only the Python standard library.",
+    "developerName": "Yuzhang Zhong",
+    "category": "Lifestyle",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "defaultPrompt": [
+      "Use $liuzi-kitchen to dynamically plan, adapt, or rescue a safe, tasty, healthy, budget-friendly bilingual student meal."
+    ],
+    "brandColor": "#0F766E",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg",
+    "screenshots": [
+      "./docs/shopping-list.webp"
+    ],
+    "websiteURL": "https://github.com/yuzhang-zhong/liuzi-kitchen",
+    "privacyPolicyURL": "https://github.com/yuzhang-zhong/liuzi-kitchen/blob/main/SECURITY.md",
+    "termsOfServiceURL": "https://github.com/yuzhang-zhong/liuzi-kitchen/blob/main/LICENSE"
+  }
+}
