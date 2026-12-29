@@ -156,7 +156,7 @@ python scripts/value_compare.py \
 「再创造」（Reuse）模式会先问储存条件，不直接给菜谱。食品安全参考要求易腐食物 2 小时内冷藏（高于 32 °C / 90 °F 时 1 小时内），室温放置超过这个时间应丢弃。
 
 **能处理食物过敏吗？**
-Skill 会先问清过敏与饮食限制，`scripts/meal_check.py` 会对你输入的配料按规则给出 PASS / WARN / FAIL 提示。它不能替代过敏检测或医疗诊断，请同时核对包装标签。
+Skill 会先问清过敏与饮食限制，`scripts/meal_check.py` 会对你输入的配料按规则给出 PASS / WARN / FAIL 提示。过敏原和食材写中文、英文都行，认不出的会列出来让你自己核对。它不能替代过敏检测或医疗诊断，请同时核对包装标签。
 
 **不克隆到 Skills 目录也能安装吗？**
 可以。兼容的安装器可以用 `gh skill install yuzhang-zhong/liuzi-kitchen liuzi-kitchen` 或 `npx skills add https://github.com/yuzhang-zhong/liuzi-kitchen --skill liuzi-kitchen`。三个 Python 小工具只需要 Python 3，不需要 API key。

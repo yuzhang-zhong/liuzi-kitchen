@@ -6,18 +6,8 @@ from __future__ import annotations
 import argparse
 from dataclasses import dataclass
 
+from allergens import screen, split_list
 
-ALLERGEN_KEYWORDS = {
-    "milk": ["milk", "cheese", "yogurt", "cream", "butter", "dairy", "牛奶", "奶酪", "酸奶", "黄油"],
-    "eggs": ["egg", "eggs", "mayo", "mayonnaise", "鸡蛋", "蛋黄酱"],
-    "fish": ["fish", "tuna", "salmon", "anchovy", "鱼", "金枪鱼", "三文鱼"],
-    "shellfish": ["shrimp", "crab", "lobster", "oyster", "clam", "虾", "蟹", "龙虾", "牡蛎", "蛤"],
-    "tree-nuts": ["almond", "walnut", "cashew", "pistachio", "pecan", "hazelnut", "杏仁", "核桃", "腰果"],
-    "peanuts": ["peanut", "花生"],
-    "wheat": ["wheat", "noodle", "pasta", "bread", "tortilla", "flour", "小麦", "面条", "意面", "面包", "面粉"],
-    "soy": ["soy", "tofu", "miso", "edamame", "tempeh", "soy sauce", "大豆", "豆腐", "味噌", "酱油"],
-    "sesame": ["sesame", "tahini", "芝麻", "芝麻油"],
-}
 
 SAFETY_TEMP = {
     "chicken": ("165 F / 74 C", "鸡肉/禽类必须到 165 F / 74 C。", "Poultry must reach 165 F / 74 C."),
@@ -47,9 +37,19 @@ def split_csv(value: str) -> list[str]:
     return [part.strip().lower() for part in value.split(",") if part.strip()]
 
 
-def contains_any(text: str, words: list[str]) -> bool:
-    lower = text.lower()
-    return any(word.lower() in lower for word in words)
+def check_allergies(findings: list[Finding], allergies: list[str], ingredients: list[str]) -> None:
+    if not allergies:
+        return
+    if not ingredients:
+        add(findings, "WARN", "没有写食材，过敏还没查。", "No ingredients given, so allergies were not checked.")
+        return
+    result = screen(allergies, ingredients)
+    for found in result.conflicts:
+        add(findings, "FAIL", f"过敏冲突: {'、'.join(found.items)} 可能含有{found.zh}。请替换并检查标签/交叉接触。", f"Allergy conflict: {', '.join(found.items)} may contain {found.en}. Replace and check labels/cross-contact.")
+    if result.unsure_items:
+        add(findings, "WARN", f"说不准的食材: {'、'.join(result.unsure_items)}。不等于安全，请看配料表或问清楚里面放了什么。", f"Cannot tell: {', '.join(result.unsure_items)}. That does not mean safe; read the label or ask what is in it.")
+    if result.unsure_allergies:
+        add(findings, "WARN", f"查不全的过敏原: {'、'.join(result.unsure_allergies)}。请逐样核对食材。", f"Cannot fully check: {', '.join(result.unsure_allergies)}. Check every ingredient yourself.")
 
 
 def render(finding: Finding, lang: str) -> str:
@@ -66,8 +66,8 @@ def add(findings: list[Finding], level: str, zh: str, en: str) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Check a student meal plan for food safety and health fit.")
-    parser.add_argument("--ingredients", default="", help="Comma-separated ingredient list.")
-    parser.add_argument("--allergies", default="none", help="Comma-separated allergens to avoid, e.g. milk,eggs,soy.")
+    parser.add_argument("--ingredients", default="", help="Ingredients in Chinese or English, separated by commas (，、; work too).")
+    parser.add_argument("--allergies", default="none", help="What to avoid, in Chinese or English: milk,eggs,soy or 牛奶、海鲜, or a single food such as 芒果.")
     parser.add_argument("--risk", default="none", help="Comma-separated risk flags: pregnant,immunocompromised,older-child,severe-allergy,diabetes,kidney,heart,eating-disorder.")
     parser.add_argument("--goal", default="balanced", help="balanced, high-protein, lower-sodium, lower-sugar, diabetes-friendly, heart-health, training, weight-loss, vegan, vegetarian.")
     parser.add_argument("--protein", default="none", choices=SAFETY_TEMP.keys())
@@ -84,15 +84,13 @@ def main() -> None:
     args = parser.parse_args()
 
     findings: list[Finding] = []
-    ingredients = args.ingredients
-    allergies = split_csv(args.allergies)
+    allergies = split_list(args.allergies)
     risks = split_csv(args.risk)
     goal = args.goal.lower()
 
-    for allergen in allergies:
-        keywords = ALLERGEN_KEYWORDS.get(allergen, [allergen])
-        if contains_any(ingredients, keywords):
-            add(findings, "FAIL", f"过敏冲突: 食材可能含有 {allergen}。请替换并检查标签/交叉接触。", f"Allergy conflict: ingredients may contain {allergen}. Replace it and check labels/cross-contact.")
+    # The protein and the starch are part of the meal too, whether or not they were listed again.
+    listed = split_list(args.ingredients) + split_list(args.protein) + split_list(args.starch)
+    check_allergies(findings, allergies, listed)
 
     if "severe-allergy" in risks and allergies:
         add(findings, "WARN", "严重过敏: 共用厨房需使用单独器具、清洁台面，并优先买密封标识清楚的食材。", "Severe allergy: in shared kitchens, use separate utensils, clean surfaces, and prefer sealed clearly labeled foods.")
