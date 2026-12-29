@@ -167,7 +167,7 @@ Cook-Live mode first checks whether the food is cooked through and safe, then gi
 Reuse mode asks how the rice was stored before giving any recipe. The food-safety reference says to refrigerate perishables within 2 hours (1 hour above 90 F / 32 C) and to discard food left at room temperature longer than that.
 
 **Does it handle food allergies?**
-The Skill asks about allergies and restrictions first, and `scripts/meal_check.py` gives rule-based PASS / WARN / FAIL checks on the ingredients you enter. It is not an allergy test or a medical diagnosis, so always check package labels.
+The Skill asks about allergies and restrictions first, and `scripts/meal_check.py` gives rule-based PASS / WARN / FAIL checks on the ingredients you enter. Write allergies and ingredients in Chinese or English; anything it does not recognize is listed for you to check yourself. It is not an allergy test or a medical diagnosis, so always check package labels.
 
 **Can I install it without cloning into the Skills folder?**
 Yes. Compatible installers can use `gh skill install yuzhang-zhong/liuzi-kitchen liuzi-kitchen` or `npx skills add https://github.com/yuzhang-zhong/liuzi-kitchen --skill liuzi-kitchen`. The three Python helpers need only Python 3 and no API key.
